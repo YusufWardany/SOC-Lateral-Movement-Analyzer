@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: soc-lateral-movement-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python web_gui.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11

@@ -1,0 +1,24 @@
+# Example network file for the SOC Lateral Movement Analyzer
+# Format:  DEVICE_A  DEVICE_B  COST
+# Optional position for the GUI:  @POS DEVICE X Y
+# A line with only one name adds an isolated device.
+
+PC-10  PC-11  2
+PC-10  PC-12  5
+PC-11  PC-13  4
+PC-12  PC-13  2
+PC-13  FS-02  3
+PC-11  FS-02  9
+FS-02  DC-02  2
+PC-12  DB-02  8
+DC-02  DB-02  1
+PC-14            # isolated laptop
+
+@POS PC-10 80 260
+@POS PC-11 260 110
+@POS PC-12 260 400
+@POS PC-13 440 260
+@POS FS-02 600 120
+@POS DC-02 740 260
+@POS DB-02 600 420
+@POS PC-14 120 470
